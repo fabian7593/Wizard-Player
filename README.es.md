@@ -10,6 +10,10 @@
 Esta es la documentación oficial de **Wizard Player**, una librería profesional y funcional para reproducir video en Android TV, teléfonos y tablets.
 Aunque está escrita con un tono sarcástico y humorístico para hacerla más entretenida, todo el contenido es completamente válido, útil y listo para producción.
 
+**En la TV, solo con el control remoto.** La app de ejemplo y el reproductor, con el foco siempre a la vista: subtítulos amarillos, otro idioma, otro tamaño de imagen y de vuelta al principio.
+
+![La app de ejemplo y el reproductor en Android TV, manejados con el control remoto](https://github.com/fabian7593/Wizard-Player/blob/main/imgs/tv-es.gif?raw=true)
+
 | En la TV | La app de ejemplo |
 |---|---|
 | ![El reproductor en Android TV, con el panel de audio y subtítulos](https://github.com/fabian7593/Wizard-Player/blob/main/imgs/player-es.jpg?raw=true) | ![La app de ejemplo, con los ajustes de subtítulos](https://github.com/fabian7593/Wizard-Player/blob/main/imgs/settings-es.jpg?raw=true) |
@@ -37,7 +41,6 @@ Aunque está escrita con un tono sarcástico y humorístico para hacerla más en
 * [Si vienes de la 0.1.x](#si-vienes-de-la-01x)
 * [Compatibilidad Infernal](#compatibilidad-infernal)
 * [Contribuir al Caos](#contribuir-al-caos)
-* [Lista de Hechizos (TODO)](#lista-de-hechizos-todo)
 * [Despedida desde el Más Allá](#despedida-desde-el-más-allá)
 
 ---
@@ -386,7 +389,7 @@ Abre el proyecto en Android Studio y ejecuta `app`, o:
 ./gradlew :app:installDebug
 ```
 
-Necesita JDK 17 o más. La misma app sirve para TV, teléfono y tablet, en inglés y en español.
+Necesita JDK 17 o más. La misma app sirve para TV, teléfono y tablet, en inglés y en español. En teléfonos y tablets también se usa en vertical; solo el reproductor se pone en horizontal, y al salir la pantalla vuelve a como la tenías.
 
 ---
 
@@ -422,6 +425,8 @@ Android 7.0 (API 24) en adelante:
 3. Compruébala: `./gradlew :WizardPlayerLibrary:testDebugUnitTest`
 4. Abre un PR con tu sangre
 
+¿Encontraste un bug? [Abre un issue](https://github.com/fabian7593/Wizard-Player/issues) con el equipo, la versión de Android y lo que hiciste antes de la maldición.
+
 O contacta directamente con [Arcane Coder](https://github.com/fabian7593)... si es que logra volver del limbo de bugs.
 En todo caso, también puedes usar la ouija, nos vemos hoy a medianoche.
 
@@ -430,19 +435,6 @@ En todo caso, también puedes usar la ouija, nos vemos hoy a medianoche.
 ```bash
 ./gradlew :WizardPlayerLibrary:publishReleasePublicationToMavenLocal
 ```
-
----
-
-## Lista de Hechizos (TODO)
-
-* [x] Doble toque para adelantar en teléfonos y tablets
-* [x] Volver al mismo tiempo de reproducción al salir y regresar entre apps
-* [x] Ventana flotante
-* [ ] Mostrar miniatura en el slider al enfocar
-* [ ] Gestos de volumen y brillo
-* [ ] Subtítulos desde una dirección aparte
-
-¿Encontraste un bug? [Abre un issue](https://github.com/fabian7593/Wizard-Player/issues) con el equipo, la versión de Android y lo que hiciste antes de la maldición.
 
 ---
 

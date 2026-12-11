@@ -10,6 +10,10 @@
 This is the official documentation for **Wizard Player**, a professional and fully functional library for video playback on Android TV, phones and tablets.
 While written in a sarcastic and humorous tone for a more entertaining read, all content is completely valid, useful, and production-ready.
 
+**On the TV, with nothing but the remote.** The sample app and the player, with the focus always in sight: yellow subtitles, another language, another picture size, and back to the beginning.
+
+![The sample app and the player on Android TV, driven with the remote](https://github.com/fabian7593/Wizard-Player/blob/main/imgs/tv-en.gif?raw=true)
+
 | On the phone | The sample app |
 |---|---|
 | ![The player on a phone](https://github.com/fabian7593/Wizard-Player/blob/main/imgs/player-en.jpg?raw=true) | ![The sample app, with the subtitle settings](https://github.com/fabian7593/Wizard-Player/blob/main/imgs/settings-en.jpg?raw=true) |
@@ -37,7 +41,6 @@ While written in a sarcastic and humorous tone for a more entertaining read, all
 * [Coming from 0.1.x](#coming-from-01x)
 * [Compatibility](#compatibility)
 * [Contribute to the Chaos](#contribute-to-the-chaos)
-* [Spell List (TODO)](#spell-list-todo)
 * [Farewell from the Beyond](#farewell-from-the-beyond)
 
 ---
@@ -386,7 +389,7 @@ Open the project in Android Studio and run `app`, or:
 ./gradlew :app:installDebug
 ```
 
-It needs JDK 17 or higher. The same app works on TV, phone and tablet, in English and Spanish.
+It needs JDK 17 or higher. The same app works on TV, phone and tablet, in English and Spanish. On phones and tablets it also works in portrait; only the player turns to landscape, and when you leave it the screen goes back to how you had it.
 
 ---
 
@@ -422,6 +425,8 @@ Android 7.0 (API 24) and later:
 3. Check it: `./gradlew :WizardPlayerLibrary:testDebugUnitTest`
 4. Open a PR with your blood
 
+Found a bug? [Open an issue](https://github.com/fabian7593/Wizard-Player/issues) with the device, the Android version and what you did before the curse.
+
 Or contact [Arcane Coder](https://github.com/fabian7593)... if he ever returns from the limbo of bugs.
 Or use a Ouija board. See you at midnight.
 
@@ -430,19 +435,6 @@ Or use a Ouija board. See you at midnight.
 ```bash
 ./gradlew :WizardPlayerLibrary:publishReleasePublicationToMavenLocal
 ```
-
----
-
-## Spell List (TODO)
-
-* [x] Double tap to seek on phones and tablets
-* [x] Resume playback and data when switching apps
-* [x] Picture-in-picture
-* [ ] Show thumbnail preview on slider focus
-* [ ] Volume and brightness gestures
-* [ ] Subtitles from a separate address
-
-Found a bug? [Open an issue](https://github.com/fabian7593/Wizard-Player/issues) with the device, the Android version and what you did before the curse.
 
 ---
 
