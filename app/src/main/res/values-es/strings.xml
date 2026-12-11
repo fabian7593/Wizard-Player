@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Inicio -->
+    <string name="play">Reproducir</string>
+    <string name="reset">Restablecer los ajustes</string>
+    <string name="add">Agregar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="never">Nunca</string>
+    <string name="seconds">%1$d s</string>
+    <string name="minutes">%1$d min</string>
+
+    <!-- Videos -->
+    <string name="section_videos">Videos</string>
+    <string name="section_videos_desc">Elige uno para verlo: el resto de la lista sigue después.</string>
+    <string name="videos_add">Agregar un video</string>
+    <string name="videos_url">Dirección (URL)</string>
+    <string name="videos_title">Título (opcional)</string>
+    <string name="videos_remove">Quitar %1$s</string>
+    <string name="videos_resume_at">Continúa en %1$s</string>
+    <string name="videos_empty">La lista está vacía. Agrega la dirección de un video para probarlo: MP4, MKV, HLS, DASH, RTSP…</string>
+
+    <!-- Reproducción -->
+    <string name="section_playback">Reproducción</string>
+    <string name="section_playback_desc">Cómo empieza, cómo sigue y cómo se cierra.</string>
+    <string name="card_playlist">Lista</string>
+    <string name="autoplay">Reproducción automática</string>
+    <string name="autoplay_desc">Empieza solo y, al terminar, pasa al siguiente video. Apagada: se cierra al terminar.</string>
+    <string name="remember_position">Recordar dónde quedó</string>
+    <string name="remember_position_desc">La próxima vez el video sigue donde lo dejaste, con «Empezar de nuevo» a la vista.</string>
+    <string name="card_leaving">Pausar y salir</string>
+    <string name="exit_on_background">Cerrar al salir de la app</string>
+    <string name="exit_on_background_desc">Pensado para TV: se cierra con su posición en vez de pausar. La ventana flotante tiene prioridad.</string>
+    <string name="reopen_after_pause">Reabrir tras una pausa larga</string>
+    <string name="reopen_after_pause_desc">Con una pausa más larga, lo más probable es que el servidor haya cortado: Reproducir abre el video otra vez, en el mismo punto.</string>
+    <string name="progress_interval">Avisos de progreso</string>
+    <string name="progress_interval_desc">Cada cuánto el reproductor le dice a la app dónde va. Se ven en Eventos.</string>
+    <string name="card_touch">Pantalla táctil</string>
+    <string name="double_tap">Doble toque para saltar</string>
+    <string name="double_tap_desc">A la izquierda retrocede, a la derecha adelanta. Cada toque de más se suma.</string>
+    <string name="double_tap_step">Segundos por toque</string>
+    <string name="double_tap_step_desc">Cuánto avanza cada toque.</string>
+    <string name="floating_window">Ventana flotante</string>
+    <string name="floating_window_desc">Un botón en el reproductor, y el video te sigue cuando sales de la app.</string>
+    <string name="cast_button">Botón de transmitir</string>
+    <string name="cast_button_desc">Una transmisión de mentira, para ver dónde iría la tuya: la librería solo da los puntos de conexión.</string>
+    <string name="cast_pretend">Aquí tu app estaría transmitiendo</string>
+    <string name="cast_stop">Volver a este equipo</string>
+
+    <!-- Idiomas -->
+    <string name="section_languages">Idiomas</string>
+    <string name="section_languages_desc">Lo que elige solo cuando un video trae varias pistas. Elephants Dream las tiene.</string>
+    <string name="audio_language">Audio</string>
+    <string name="audio_language_desc">Si el video no lo trae, suena el suyo.</string>
+    <string name="subtitle_language">Subtítulos</string>
+    <string name="subtitle_language_desc">Distingue el español latino del de España, cuando la pista lo dice.</string>
+    <string name="language_buttons">Botones en el reproductor</string>
+    <string name="language_buttons_desc">Juntos: un solo panel con las dos columnas.</string>
+    <string name="language_buttons_together">Juntos</string>
+    <string name="language_buttons_separate">Separados</string>
+    <string name="language_buttons_hidden">Ocultos</string>
+
+    <!-- Estilo de los subtítulos -->
+    <string name="section_subtitles">Subtítulos</string>
+    <string name="section_subtitles_desc">Así se ven en esta pantalla.</string>
+    <string name="subtitle_preview">El mago ha hablado</string>
+    <string name="subtitle_size">Tamaño</string>
+    <string name="subtitle_size_desc">Sigue la altura de la imagen.</string>
+    <string name="size_xsmall">Muy pequeño</string>
+    <string name="size_small">Pequeño</string>
+    <string name="size_medium">Mediano</string>
+    <string name="size_large">Grande</string>
+    <string name="subtitle_border">Contorno</string>
+    <string name="subtitle_border_desc">Lo que los deja leer sobre una escena clara.</string>
+    <string name="border_none">Ninguno</string>
+    <string name="border_thin">Fino</string>
+    <string name="border_thick">Grueso</string>
+    <string name="subtitle_color">Color</string>
+    <string name="subtitle_color_desc">Cualquier color RGB.</string>
+    <string name="subtitle_shadow">Sombra</string>
+    <string name="subtitle_shadow_desc">Un poco más de trabajo para los equipos débiles.</string>
+
+    <!-- Imagen -->
+    <string name="section_picture">Imagen</string>
+    <string name="section_picture_desc">Cómo llena el video la pantalla.</string>
+    <string name="video_size">Tamaño al empezar</string>
+    <string name="video_size_desc">Se puede cambiar mientras lo ves, con el botón Imagen.</string>
+    <string name="picture_button">Botón Imagen</string>
+    <string name="picture_button_desc">Abre el panel con los tamaños.</string>
+    <string name="stretch_old_videos">Ensanchar videos viejos</string>
+    <string name="stretch_old_videos_desc">Los videos 4:3 llenan la pantalla en 16:9, un poco estirados. Solo con el tamaño en Ajustar.</string>
+
+    <!-- Apariencia -->
+    <string name="section_look">Apariencia</string>
+    <string name="section_look_desc">Tu marca en el reproductor.</string>
+    <string name="card_colors">Colores</string>
+    <string name="accent_color">Acento</string>
+    <string name="accent_color_desc">La barra de progreso y la opción que está puesta.</string>
+    <string name="panel_color">Paneles laterales</string>
+    <string name="panel_color_desc">El fondo de Audio y subtítulos y de Imagen.</string>
+    <string name="double_tap_color">Destello del doble toque</string>
+    <string name="double_tap_color_desc">La media luna que muestra cuánto saltaste.</string>
+    <string name="card_brand">Marca de agua</string>
+    <string name="watermark">Mostrar el logo</string>
+    <string name="watermark_desc">En la esquina, mientras los controles están ocultos.</string>
+    <string name="watermark_size">Tamaño del logo</string>
+    <string name="watermark_size_desc">En dp, para que se vea igual en cualquier pantalla.</string>
+
+    <!-- Rendimiento -->
+    <string name="section_performance">Rendimiento</string>
+    <string name="section_performance_desc">Desde una caja de TV barata hasta un celular de gama alta.</string>
+    <string name="device_power">Este equipo es…</string>
+    <string name="device_power_desc">Ajusta de una vez todo lo de video de abajo, y el contorno y la sombra de los subtítulos.</string>
+    <string name="device_strong">Potente</string>
+    <string name="device_normal">Normal</string>
+    <string name="device_weak">Débil</string>
+    <string name="card_video">Video</string>
+    <string name="buffer">Lectura por adelantado</string>
+    <string name="buffer_desc">Más aguanta mejor una mala conexión y ocupa más memoria. Nunca pasa de un octavo de la que hay libre.</string>
+    <string name="decoding">Decodificación</string>
+    <string name="decoding_desc">Por hardware es más rápida; por software es el plan B cuando la imagen sale mal.</string>
+    <string name="decoding_hardware">Hardware</string>
+    <string name="decoding_auto">Automática</string>
+    <string name="decoding_software">Software</string>
+    <string name="decode_quality">Calidad o velocidad</string>
+    <string name="decode_quality_desc">Velocidad se salta parte del filtro de imagen: ayuda a los equipos viejos con videos pesados.</string>
+    <string name="decode_quality_best">Calidad</string>
+    <string name="decode_quality_balanced">Equilibrado</string>
+    <string name="decode_quality_fast">Velocidad</string>
+    <string name="strict_hardware">Hardware o nada</string>
+    <string name="strict_hardware_desc">Nunca pasa a software. Para saber qué decodifica de verdad un equipo.</string>
+    <string name="no_drop_frames">Conservar los cuadros tardíos</string>
+    <string name="no_drop_frames_desc">Los muestra aunque lleguen tarde: no se pierde nada, pero el sonido puede desfasarse.</string>
+    <string name="no_skip_frames">Decodificar todos los cuadros</string>
+    <string name="no_skip_frames_desc">Nunca se salta uno para ponerse al día.</string>
+    <string name="card_sound">Sonido</string>
+    <string name="software_audio">Decodificar el sonido por software</string>
+    <string name="software_audio_desc">El remedio para las TV que reproducen Dolby o DTS en silencio.</string>
+    <string name="normalize_volume">Emparejar el volumen</string>
+    <string name="normalize_volume_desc">Se acabaron los diálogos susurrados y las explosiones a todo volumen.</string>
+    <string name="stereo_downmix">Mezclar a estéreo</string>
+    <string name="stereo_downmix_desc">Voces más claras en dos parlantes cuando el video es 5.1.</string>
+
+    <!-- Eventos -->
+    <string name="section_events">Eventos</string>
+    <string name="section_events_desc">Lo que el reproductor le dijo a la app: cada aviso, el más nuevo primero.</string>
+    <string name="events_empty">Nada todavía. Reproduce un video y vuelve.</string>
+    <string name="events_clear">Limpiar</string>
+
+    <!-- Textos del reproductor -->
+    <string name="player_audio">Audio</string>
+    <string name="player_subtitles">Subtítulos</string>
+    <string name="player_audio_subtitles">Audio y subtítulos</string>
+    <string name="player_subtitles_off">Desactivados</string>
+    <string name="player_picture">Imagen</string>
+    <string name="player_next">Siguiente video</string>
+    <string name="player_pause">Pausar</string>
+    <string name="play_pause">Reproducir o pausar</string>
+    <string name="player_rewind">Retroceder %1$d segundos</string>
+    <string name="player_forward">Adelantar %1$d segundos</string>
+    <string name="player_cast">Transmitir</string>
+    <string name="player_exit_prompt">Presiona atrás de nuevo para salir</string>
+    <string name="player_no_connection">Sin conexión a internet</string>
+    <string name="player_resuming_from">Continuando desde %1$s</string>
+    <string name="player_start_over">Empezar de nuevo</string>
+    <string name="player_close">Cerrar</string>
+    <string name="player_back">Volver</string>
+    <string name="player_key_back">Atrás</string>
+    <string name="player_hint_select">elegir</string>
+    <string name="player_hint_apply">aplicar</string>
+    <string name="player_hint_change_column">cambiar columna</string>
+    <string name="player_hint_close">cerrar</string>
+    <string name="player_size_autofit">Ajustar</string>
+    <string name="player_size_fill">Llenar pantalla</string>
+    <string name="player_size_cinematic">Cine (2:1)</string>
+    <string name="player_size_autofit_desc">Se adapta automáticamente a la pantalla</string>
+    <string name="player_size_fill_desc">Sin barras negras, recorta los bordes</string>
+    <string name="player_size_cinematic_desc">Formato panorámico de cine</string>
+    <string name="player_size_16_9_desc">Pantalla ancha estándar</string>
+    <string name="player_size_4_3_desc">Formato clásico de TV</string>
+    <string name="player_size_ultrawide_desc">Formato ultra panorámico</string>
+</resources>

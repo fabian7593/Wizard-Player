@@ -21,8 +21,10 @@ dependencyResolutionManagement {
     }
 }
 
-//TODO coment for include(":app") and rootProject.name = "WizardPlayerLibrary" upload library, and decomment for debbug project
-//rootProject.name = "WizardPlayerLibrary"
 rootProject.name = "wizardplayer"
-include(":app")
 include(":WizardPlayerLibrary")
+
+// The demo app. JitPack (which sets JITPACK=true) only publishes the library, so it skips it.
+if (System.getenv("JITPACK") != "true") {
+    include(":app")
+}

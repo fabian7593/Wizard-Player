@@ -1,52 +1,34 @@
 package com.wizardskull.example.ui.theme
 
-import android.app.Activity
-import android.os.Build
-import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
-import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.runtime.CompositionLocalProvider
 
-private val DarkColorScheme = darkColorScheme(
-    primary = SkullGreen,
-    secondary = DarkWitchGreen,
+private val WizardColorScheme = darkColorScheme(
+    primary = NecroGreen,
+    onPrimary = VoidBlack,
+    primaryContainer = SkullGreen,
+    onPrimaryContainer = SpiritWhite,
+    secondary = SkullGreen,
+    onSecondary = SpiritWhite,
     tertiary = NecroGreen,
-    background = VoidBlack,
-    surface = DarkWitchGreen,
-    onPrimary = SpiritWhite,
-    onSecondary = NecroGreen,
     onTertiary = VoidBlack,
-    onBackground = SpiritWhite,
-    onSurface = SpiritWhite,
-)
-
-private val LightColorScheme = darkColorScheme(
-    primary = SkullGreen,
-    secondary = DarkWitchGreen,
-    tertiary = NecroGreen,
     background = VoidBlack,
-    surface = DarkWitchGreen,
-    onPrimary = SpiritWhite,
-    onSecondary = NecroGreen,
-    onTertiary = VoidBlack,
     onBackground = SpiritWhite,
+    surface = CardGreen,
     onSurface = SpiritWhite,
+    surfaceVariant = ControlGreen,
+    onSurfaceVariant = MistGreen,
+    surfaceContainerHigh = CardGreen,
+    outline = OutlineGreen,
+    outlineVariant = OutlineGreen
 )
-
 
 @Composable
-fun WizardPlayerTheme(
-    content: @Composable () -> Unit
-) {
-    val colorScheme = DarkColorScheme
-
-    MaterialTheme(
-        colorScheme = colorScheme,
-        typography = Typography,
-        content = content
-    )
+fun WizardPlayerTheme(content: @Composable () -> Unit) {
+    MaterialTheme(colorScheme = WizardColorScheme, typography = Typography) {
+        CompositionLocalProvider(LocalContentColor provides WizardColorScheme.onBackground, content = content)
+    }
 }

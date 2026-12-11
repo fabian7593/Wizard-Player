@@ -7,9 +7,11 @@ import android.os.Build
 object GeneralUtils {
 
     fun formatTime(seconds: Long): String {
-        val hours = seconds / 3600
-        val minutes = (seconds % 3600) / 60
-        val secs = seconds % 60
+        // LibVLC reports -1 while it does not know the position yet: it showed "00:-1"
+        val total = seconds.coerceAtLeast(0)
+        val hours = total / 3600
+        val minutes = (total % 3600) / 60
+        val secs = total % 60
 
         return if (hours > 0)
             "%02d:%02d:%02d".format(hours, minutes, secs)

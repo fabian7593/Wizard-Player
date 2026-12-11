@@ -1,9 +1,186 @@
-
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Wizard Player</string>
-    <string name="label_id_numeric">ID numérico</string>
-    <string name="button_add">Agregar</string>
-    <string name="text_show_brand">MOSTRAR MARCA</string>
-    <string name="text_poor_cpu">MODO CPU DÉBIL :(</string>
-    <string name="button_play_all">▶ Reproducir todos los capítulos</string>
+    <string name="app_name" translatable="false">Wizard Player</string>
+
+    <!-- Home -->
+    <string name="play">Play</string>
+    <string name="reset">Reset settings</string>
+    <string name="add">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="never">Never</string>
+    <string name="seconds">%1$d s</string>
+    <string name="minutes">%1$d min</string>
+
+    <!-- Videos -->
+    <string name="section_videos">Videos</string>
+    <string name="section_videos_desc">Pick one to play it: the rest of the list follows it.</string>
+    <string name="videos_add">Add a video</string>
+    <string name="videos_url">Address (URL)</string>
+    <string name="videos_title">Title (optional)</string>
+    <string name="videos_remove">Remove %1$s</string>
+    <string name="videos_resume_at">Resumes at %1$s</string>
+    <string name="videos_empty">The list is empty. Add the address of a video to try it: MP4, MKV, HLS, DASH, RTSP…</string>
+
+    <!-- Playback -->
+    <string name="section_playback">Playback</string>
+    <string name="section_playback_desc">How the player starts, moves on and leaves.</string>
+    <string name="card_playlist">Playlist</string>
+    <string name="autoplay">Autoplay</string>
+    <string name="autoplay_desc">Starts by itself, and at the end plays the next video. Off: it closes at the end.</string>
+    <string name="remember_position">Remember the position</string>
+    <string name="remember_position_desc">Next time the video resumes where you left it, with “Start over” in sight.</string>
+    <string name="card_leaving">Pausing and leaving</string>
+    <string name="exit_on_background">Close when leaving the app</string>
+    <string name="exit_on_background_desc">Meant for TVs: it closes with its position instead of pausing. The floating window goes first.</string>
+    <string name="reopen_after_pause">Reopen after a long pause</string>
+    <string name="reopen_after_pause_desc">Paused longer than this, the server has probably hung up: Play opens the stream again, at the same point.</string>
+    <string name="progress_interval">Progress reports</string>
+    <string name="progress_interval_desc">How often the player tells the app where it is. See it in Events.</string>
+    <string name="card_touch">Touch screen</string>
+    <string name="double_tap">Double tap to seek</string>
+    <string name="double_tap_desc">On the left it goes back, on the right it goes forward. Every extra tap adds up.</string>
+    <string name="double_tap_step">Seconds per tap</string>
+    <string name="double_tap_step_desc">How far each tap moves.</string>
+    <string name="floating_window">Picture in picture</string>
+    <string name="floating_window_desc">A button in the player, and the video follows you when you leave the app.</string>
+    <string name="cast_button">Cast button</string>
+    <string name="cast_button_desc">A pretend cast, to see where your own would go: the library only gives the hooks.</string>
+    <string name="cast_pretend">This is where your app would be casting</string>
+    <string name="cast_stop">Back to this device</string>
+
+    <!-- Languages -->
+    <string name="section_languages">Languages</string>
+    <string name="section_languages_desc">What it picks by itself when a video has several tracks. Elephants Dream has them.</string>
+    <string name="audio_language">Audio</string>
+    <string name="audio_language_desc">If the video does not have it, its own default plays.</string>
+    <string name="subtitle_language">Subtitles</string>
+    <string name="subtitle_language_desc">It knows Latin American Spanish from Spain’s, when the track says so.</string>
+    <string name="language_buttons">Buttons in the player</string>
+    <string name="language_buttons_desc">Together: one panel with both columns.</string>
+    <string name="language_buttons_together">Together</string>
+    <string name="language_buttons_separate">Separate</string>
+    <string name="language_buttons_hidden">Hidden</string>
+
+    <!-- Subtitles -->
+    <string name="section_subtitles">Subtitle style</string>
+    <string name="section_subtitles_desc">This is how they look on this screen.</string>
+    <string name="subtitle_preview">The wizard has spoken</string>
+    <string name="subtitle_size">Size</string>
+    <string name="subtitle_size_desc">It follows the height of the picture.</string>
+    <string name="size_xsmall">Very small</string>
+    <string name="size_small">Small</string>
+    <string name="size_medium">Medium</string>
+    <string name="size_large">Large</string>
+    <string name="subtitle_border">Outline</string>
+    <string name="subtitle_border_desc">What makes them readable over a bright scene.</string>
+    <string name="border_none">None</string>
+    <string name="border_thin">Thin</string>
+    <string name="border_thick">Thick</string>
+    <string name="subtitle_color">Color</string>
+    <string name="subtitle_color_desc">Any RGB color.</string>
+    <string name="subtitle_shadow">Shadow</string>
+    <string name="subtitle_shadow_desc">A bit more work for weak devices.</string>
+
+    <!-- Picture -->
+    <string name="section_picture">Picture</string>
+    <string name="section_picture_desc">How the video fills the screen.</string>
+    <string name="video_size">Starting size</string>
+    <string name="video_size_desc">It can be changed while watching, from the Picture button.</string>
+    <string name="picture_button">Picture button</string>
+    <string name="picture_button_desc">Opens the panel with the sizes.</string>
+    <string name="stretch_old_videos">Widen old videos</string>
+    <string name="stretch_old_videos_desc">4:3 videos fill the screen at 16:9, a little stretched. Only with the size on Fit.</string>
+
+    <!-- Look -->
+    <string name="section_look">Look</string>
+    <string name="section_look_desc">Your brand on the player.</string>
+    <string name="card_colors">Colors</string>
+    <string name="accent_color">Accent</string>
+    <string name="accent_color_desc">The progress bar and the option that is on.</string>
+    <string name="panel_color">Side panels</string>
+    <string name="panel_color_desc">The background of Audio &amp; subtitles and Picture.</string>
+    <string name="double_tap_color">Double tap flash</string>
+    <string name="double_tap_color_desc">The half-moon that shows how far you moved.</string>
+    <string name="card_brand">Watermark</string>
+    <string name="watermark">Show the logo</string>
+    <string name="watermark_desc">In the corner, while the controls are hidden.</string>
+    <string name="watermark_size">Logo size</string>
+    <string name="watermark_size_desc">In dp, so it looks the same on every screen.</string>
+
+    <!-- Performance -->
+    <string name="section_performance">Performance</string>
+    <string name="section_performance_desc">From a cheap TV box to a flagship phone.</string>
+    <string name="device_power">This device is…</string>
+    <string name="device_power_desc">Sets everything about the video below in one go, and the subtitle outline and shadow.</string>
+    <string name="device_strong">Powerful</string>
+    <string name="device_normal">Normal</string>
+    <string name="device_weak">Weak</string>
+    <string name="card_video">Video</string>
+    <string name="buffer">Read ahead</string>
+    <string name="buffer_desc">More survives a bad connection better and takes more memory. It never takes more than an eighth of what is free.</string>
+    <string name="decoding">Decoding</string>
+    <string name="decoding_desc">Hardware is faster; software is the plan B when the picture comes out wrong.</string>
+    <string name="decoding_hardware">Hardware</string>
+    <string name="decoding_auto">Automatic</string>
+    <string name="decoding_software">Software</string>
+    <string name="decode_quality">Quality or speed</string>
+    <string name="decode_quality_desc">Speed skips part of the picture filter: it helps old devices with heavy videos.</string>
+    <string name="decode_quality_best">Quality</string>
+    <string name="decode_quality_balanced">Balanced</string>
+    <string name="decode_quality_fast">Speed</string>
+    <string name="strict_hardware">Hardware or nothing</string>
+    <string name="strict_hardware_desc">Never falls back to software. To find out what a device can really decode.</string>
+    <string name="no_drop_frames">Keep late frames</string>
+    <string name="no_drop_frames_desc">Shows them even if they come late: nothing is lost, but the sound may drift.</string>
+    <string name="no_skip_frames">Decode every frame</string>
+    <string name="no_skip_frames_desc">Never skips one to catch up.</string>
+    <string name="card_sound">Sound</string>
+    <string name="software_audio">Decode the sound in software</string>
+    <string name="software_audio_desc">The cure for TVs that play Dolby or DTS in silence.</string>
+    <string name="normalize_volume">Even out the volume</string>
+    <string name="normalize_volume_desc">No more whispered dialogues and deafening explosions.</string>
+    <string name="stereo_downmix">Mix down to stereo</string>
+    <string name="stereo_downmix_desc">Clearer voices on two speakers when the video is 5.1.</string>
+
+    <!-- Events -->
+    <string name="section_events">Events</string>
+    <string name="section_events_desc">What the player told the app: every callback, the newest first.</string>
+    <string name="events_empty">Nothing yet. Play a video and come back.</string>
+    <string name="events_clear">Clear</string>
+
+    <!-- The player's texts -->
+    <string name="player_audio">Audio</string>
+    <string name="player_subtitles">Subtitles</string>
+    <string name="player_audio_subtitles">Audio &amp; subtitles</string>
+    <string name="player_subtitles_off">Off</string>
+    <string name="player_picture">Picture</string>
+    <string name="player_next">Next video</string>
+    <string name="player_pause">Pause</string>
+    <string name="play_pause">Play or pause</string>
+    <string name="player_rewind">Rewind %1$d seconds</string>
+    <string name="player_forward">Forward %1$d seconds</string>
+    <string name="player_cast">Cast</string>
+    <string name="player_exit_prompt">Press back again to exit</string>
+    <string name="player_no_connection">No internet connection</string>
+    <string name="player_resuming_from">Resuming from %1$s</string>
+    <string name="player_start_over">Start over</string>
+    <string name="player_close">Close</string>
+    <string name="player_back">Back</string>
+    <string name="player_key_back">Back</string>
+    <string name="player_hint_select">select</string>
+    <string name="player_hint_apply">apply</string>
+    <string name="player_hint_change_column">change column</string>
+    <string name="player_hint_close">close</string>
+    <string name="player_size_autofit">Fit</string>
+    <string name="player_size_fill">Fill screen</string>
+    <string name="player_size_cinematic">Cinema (2:1)</string>
+    <string name="player_size_16_9" translatable="false">16:9</string>
+    <string name="player_size_4_3" translatable="false">4:3</string>
+    <string name="player_size_ultrawide" translatable="false">21:9</string>
+    <string name="player_size_autofit_desc">Adapts automatically to your screen</string>
+    <string name="player_size_fill_desc">No black bars, crops the edges</string>
+    <string name="player_size_cinematic_desc">Wide cinema format</string>
+    <string name="player_size_16_9_desc">Standard widescreen</string>
+    <string name="player_size_4_3_desc">Classic TV format</string>
+    <string name="player_size_ultrawide_desc">Ultra-wide cinema format</string>
 </resources>

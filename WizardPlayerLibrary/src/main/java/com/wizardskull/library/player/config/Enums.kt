@@ -20,7 +20,8 @@ enum class VideoSizePreference(val value: String) : Parcelable {
     FILL("fill"),
     CINEMATIC("cinematic"),
     RATIO_16_9("16:9"),
-    RATIO_4_3("4:3");
+    RATIO_4_3("4:3"),
+    RATIO_ULTRAWIDE("21:9");
 
     override fun toString(): String = value
 }

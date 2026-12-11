@@ -3,15 +3,15 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
+    <!-- One app for phones, tablets and TVs -->
     <uses-feature android:name="android.software.leanback" android:required="false" />
     <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
 
-
     <application
         android:allowBackup="true"
+        android:banner="@drawable/bannertv"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
@@ -19,19 +19,14 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.WizardPlayer"
-        android:banner="@drawable/bannertv"
-        android:screenOrientation="landscape"
-        android:exported="true"
-        android:configChanges="orientation|screenSize"
-        tools:targetApi="31"
-        android:usesCleartextTraffic="false"
-        >
+        tools:targetApi="31">
+        <!-- configChanges: the activity must not be recreated while a video plays (the player turns
+             the phone to landscape, and the floating window resizes it) -->
         <activity
             android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode"
             android:exported="true"
-            android:configChanges="orientation|screenSize"
-            android:label="@string/app_name"
-            android:theme="@style/Theme.WizardPlayer">
+            android:supportsPictureInPicture="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
