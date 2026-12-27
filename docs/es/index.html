@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wizard Player: reproductor de video para Android TV, teléfono y tablet</title>
+  <meta name="description" content="Librería gratis y de código abierto: controles para la TV y para los dedos, idiomas, subtítulos y el motor de VLC, en una función de Jetpack Compose.">
+  <meta name="theme-color" content="#0c2618">
+  <link rel="canonical" href="https://fabian7593.github.io/Wizard-Player/es/">
+  <link rel="alternate" hreflang="en" href="https://fabian7593.github.io/Wizard-Player/">
+  <link rel="alternate" hreflang="es" href="https://fabian7593.github.io/Wizard-Player/es/">
+  <link rel="alternate" hreflang="x-default" href="https://fabian7593.github.io/Wizard-Player/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wizard Player: reproductor de video para Android TV, teléfono y tablet">
+  <meta property="og:description" content="Librería gratis y de código abierto: controles para la TV y para los dedos, idiomas, subtítulos y el motor de VLC, en una función de Jetpack Compose.">
+  <meta property="og:url" content="https://fabian7593.github.io/Wizard-Player/es/">
+  <meta property="og:image" content="https://fabian7593.github.io/Wizard-Player/img/og.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../img/skull-neutral.svg">
+  <link rel="preload" as="font" type="font/woff2" href="../fonts/anybody.woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="name" href="./">Wizard Player</a>
+    <nav aria-label="Secciones">
+      <a href="#lab">Probar</a>
+      <a href="#install">Instalar</a>
+      <a href="#video">Video</a>
+      <a href="https://github.com/fabian7593/Wizard-Player">GitHub</a>
+      <a class="lang" href="../" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Un reproductor de video completo, en una sola función</h1>
+        <p class="lead">Wizard Player pone en tu app Android los controles para la TV y para los dedos, los idiomas, los subtítulos y mucha paciencia con las malas conexiones. Por dentro lleva el motor de VLC. Es gratis y de código abierto.</p>
+        <div class="copy-line">
+          <p>build.gradle.kts</p>
+          <code id="dependency" tabindex="0">implementation(&#10;    "com.github.fabian7593:Wizard-Player:1.0.0"&#10;)</code>
+          <button class="copy" type="button" data-copy="dependency" data-done="Copiado">Copiar</button>
+        </div>
+        <div class="actions">
+          <a class="button main" href="#install">Ver cómo se instala</a>
+          <a class="button line" href="#video">Ver el video (9 min)</a>
+        </div>
+      </div>
+      <div>
+        <div class="tv"><video id="clip" src="../img/tv.mp4" poster="../img/tv.webp" width="1120" height="630" autoplay muted loop playsinline aria-label="Grabación de la app de ejemplo en Android TV: con el control remoto se abre el panel de audio y subtítulos y se elige otro idioma."></video></div>
+        <div class="stand"></div>
+        <div class="under-tv">
+          <p>La app de ejemplo en Android TV, manejada solo con el control remoto. Película: Elephants Dream.</p>
+          <button class="pause" id="pause" type="button" data-pause="Pausar" data-play="Reproducir" hidden>Pausar</button>
+        </div>
+        <div class="narrator">
+          <svg viewBox="0 0 1000 1080" id="skull" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="mR0-pelo" x1="0" y1="470" x2="0" y2="880" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f5e36"></stop><stop offset="0.5" stop-color="#2f9a34"></stop><stop offset="1" stop-color="#63d824"></stop></linearGradient><linearGradient id="mR0-hueso" x1="0" y1="420" x2="0" y2="820" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a9cb4c"></stop><stop offset="0.35" stop-color="#cbe76a"></stop><stop offset="1" stop-color="#c1de5c"></stop></linearGradient><linearGradient id="mR0-tela" x1="250" y1="60" x2="780" y2="380" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2f7f4c"></stop><stop offset="0.55" stop-color="#22663f"></stop><stop offset="1" stop-color="#164a2e"></stop></linearGradient><linearGradient id="mR0-ala" x1="0" y1="340" x2="0" y2="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2c7a48"></stop><stop offset="1" stop-color="#1a5434"></stop></linearGradient><radialGradient id="mR0-brasa"><stop offset="0" stop-color="#ffffff"></stop><stop offset="0.45" stop-color="#dcff8a"></stop><stop offset="1" stop-color="#7be21f"></stop></radialGradient><radialGradient id="mR0-halo"><stop offset="0" stop-color="#8bf02c" stop-opacity="0.55"></stop><stop offset="1" stop-color="#8bf02c" stop-opacity="0"></stop></radialGradient><radialGradient id="mR0-fondoOjo"><stop offset="0" stop-color="#12300f"></stop><stop offset="1" stop-color="#050a06"></stop></radialGradient><radialGradient id="mR0-boca" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="#6fd61e" stop-opacity="0.14"></stop><stop offset="1" stop-color="#0b1f0b" stop-opacity="0"></stop></radialGradient><clipPath id="mR0-cuenca"><path d="M 322 566 C 326 540 372 528 414 540 C 448 550 468 572 468 600 C 466 634 436 654 400 652 C 356 650 322 612 322 566 Z"></path></clipPath><clipPath id="mR0-craneo"><path d="M 500 385 L 326 395 C 296 440 286 492 291 545 C 272 572 270 618 290 646 C 308 670 340 678 364 672 C 374 700 384 716 390 742 C 392 768 400 786 414 794 C 440 806 470 811 500 811 C 530 811 560 806 586 794 C 600 786 608 768 610 742 C 616 716 626 700 636 672 C 660 678 692 670 710 646 C 730 618 728 572 709 545 C 714 492 704 440 674 395 Z"></path></clipPath><clipPath id="mR0-mandibula"><path d="M 338 716 C 340 790 356 850 390 896 C 418 932 458 946 500 946 C 542 946 582 932 610 896 C 644 850 660 790 662 716 C 648 762 630 798 606 826 C 574 846 538 852 500 852 C 462 852 426 846 394 826 C 370 798 352 762 338 716 Z"></path></clipPath></defs><g transform="rotate(0 500 720)"><g transform="rotate(0 500 480)"><g><path d="M 330 455 L 236 520 L 262 548 L 206 622 L 250 640 L 158 742 L 246 728 L 186 838 C 262 826 330 800 372 752 L 400 600 Z" fill="url(#mR0-pelo)" stroke="#07100a" stroke-width="14" stroke-linejoin="round"></path><path d="M 270 560 L 300 650 L 236 700 L 292 690 L 262 770 C 304 752 330 730 346 700 L 322 560 Z" fill="#17482a" opacity="0.75"></path></g><g transform="translate(1000 0) scale(-1 1)"><path d="M 330 455 L 236 520 L 262 548 L 206 622 L 250 640 L 158 742 L 246 728 L 186 838 C 262 826 330 800 372 752 L 400 600 Z" fill="url(#mR0-pelo)" stroke="#07100a" stroke-width="14" stroke-linejoin="round"></path><path d="M 270 560 L 300 650 L 236 700 L 292 690 L 262 770 C 304 752 330 730 346 700 L 322 560 Z" fill="#17482a" opacity="0.75"></path></g></g><path d="M 368 690 L 632 690 L 652 750.88 L 632 808.88 C 600 888.88 400 888.88 368 808.88 L 348 750.88 Z" fill="#07100a"></path><ellipse cx="500" cy="819" rx="118" ry="32.22" fill="url(#mR0-boca)"></ellipse><g transform="translate(500 8.88) rotate(0 0 760) scale(1.01 1) translate(-500 0)"><path d="M 338 716 C 340 790 356 850 390 896 C 418 932 458 946 500 946 C 542 946 582 932 610 896 C 644 850 660 790 662 716 C 648 762 630 798 606 826 C 574 846 538 852 500 852 C 462 852 426 846 394 826 C 370 798 352 762 338 716 Z" fill="#cbe76a" stroke="#07100a" stroke-width="14" stroke-linejoin="round"></path><g clip-path="url(#mR0-mandibula)"><path d="M 330 700 L 392 826 C 402 872 420 910 452 950 L 330 950 Z" fill="#93b53c"></path><path d="M 670 700 L 608 826 C 598 872 580 910 548 950 L 670 950 Z" fill="#93b53c"></path><path d="M 446 882 C 480 896 520 896 554 882 C 530 908 470 908 446 882 Z" fill="#e6f7a0"></path></g><path d="M 338 716 C 340 790 356 850 390 896 C 418 932 458 946 500 946 C 542 946 582 932 610 896 C 644 850 660 790 662 716 C 648 762 630 798 606 826 C 574 846 538 852 500 852 C 462 852 426 846 394 826 C 370 798 352 762 338 716 Z" fill="none" stroke="#07100a" stroke-width="14" stroke-linejoin="round"></path><path d="M 420 843.5 L 422 807.5 Q 435.5 797.5 449 807.5 L 451 843.5 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 453 848.5 L 455 806.5 Q 469.5 796.5 484 806.5 L 486 848.5 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 487 853.5 L 489 808.5 Q 504 798.5 519 808.5 L 521 853.5 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 522 853.5 L 524 809.5 Q 539 799.5 554 809.5 L 556 853.5 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 556 848.5 L 558 807.5 Q 572.5 797.5 587 807.5 L 589 848.5 Z" fill="#dff08f" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 589 843.5 L 591 809.5 Q 604 799.5 617 809.5 L 619 843.5 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path></g><path d="M 500 385 L 326 395 C 296 440 286 492 291 545 C 272 572 270 618 290 646 C 308 670 340 678 364 672 C 374 700 384 716 390 742 C 392 768 400 786 414 794 C 440 806 470 811 500 811 C 530 811 560 806 586 794 C 600 786 608 768 610 742 C 616 716 626 700 636 672 C 660 678 692 670 710 646 C 730 618 728 572 709 545 C 714 492 704 440 674 395 Z" fill="url(#mR0-hueso)" stroke="#07100a" stroke-width="14" stroke-linejoin="round"></path><g clip-path="url(#mR0-craneo)"><path d="M 270 380 L 330 380 C 312 450 312 500 322 560 C 326 610 340 640 372 672 L 330 690 L 262 660 Z" fill="#93b53c"></path><path d="M 730 380 L 670 380 C 688 450 688 500 678 560 C 674 610 660 640 628 672 L 670 690 L 738 660 Z" fill="#93b53c"></path><g><path d="M 372 672 C 402 690 424 704 436 742 C 420 730 402 726 388 730 Z" fill="#5f7f27"></path><path d="M 300 604 C 306 640 334 660 366 660 C 340 672 300 664 292 632 Z" fill="#e6f7a0"></path></g><g transform="translate(1000 0) scale(-1 1)"><path d="M 372 672 C 402 690 424 704 436 742 C 420 730 402 726 388 730 Z" fill="#5f7f27"></path><path d="M 300 604 C 306 640 334 660 366 660 C 340 672 300 664 292 632 Z" fill="#e6f7a0"></path></g><path d="M 470 470 C 486 500 486 540 476 566 C 492 552 508 552 524 566 C 514 540 514 500 530 470 Z" fill="#93b53c" opacity="0.7"></path><path d="M 592 420 L 580 452 L 602 470 L 588 498" fill="none" stroke="#07100a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path></g><path d="M 500 385 L 326 395 C 296 440 286 492 291 545 C 272 572 270 618 290 646 C 308 670 340 678 364 672 C 374 700 384 716 390 742 C 392 768 400 786 414 794 C 440 806 470 811 500 811 C 530 811 560 806 586 794 C 600 786 608 768 610 742 C 616 716 626 700 636 672 C 660 678 692 670 710 646 C 730 618 728 572 709 545 C 714 492 704 440 674 395 Z" fill="none" stroke="#07100a" stroke-width="14" stroke-linejoin="round"></path><path d="M 500 628 C 482 646 466 676 464 704 C 470 718 484 714 491 702 L 500 688 L 509 702 C 516 714 530 718 536 704 C 534 676 518 646 500 628 Z" fill="#07100a"></path><path d="M 402 764 L 404 798 Q 418.5 812 433 798 L 435 764 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 438 772 L 440 818 Q 456 832 472 818 L 474 772 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 476 772 L 478 824 Q 495 838 512 824 L 514 772 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 516 772 L 518 819 L 530 805 L 551 825 L 554 772 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 554 772 L 556 819 Q 572 833 588 819 L 590 772 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 590 764 L 592 798 Q 606.5 812 621 798 L 623 764 Z" fill="#e6f7a0" stroke="#07100a" stroke-width="7" stroke-linejoin="round"></path><path d="M 322 566 C 326 540 372 528 414 540 C 448 550 468 572 468 600 C 466 634 436 654 400 652 C 356 650 322 612 322 566 Z" fill="#050a06" stroke="#07100a" stroke-width="9"></path><g clip-path="url(#mR0-cuenca)"><ellipse cx="398" cy="600" rx="86" ry="62" fill="url(#mR0-fondoOjo)"></ellipse><g class="eye" data-side="1" transform="translate(398.0 598)"><circle r="62.5" fill="url(#mR0-halo)"></circle><circle r="25" fill="url(#mR0-brasa)"></circle><circle cx="-7.5" cy="-8.5" r="6" fill="#ffffff"></circle></g><rect x="300" y="408.24" width="190" height="130" fill="#93b53c" stroke="#07100a" stroke-width="8"></rect><ellipse cx="396" cy="760" rx="130" ry="98" fill="#cbe76a" stroke="#07100a" stroke-width="8"></ellipse></g><g transform="translate(1000 0) scale(-1 1)"><path d="M 322 566 C 326 540 372 528 414 540 C 448 550 468 572 468 600 C 466 634 436 654 400 652 C 356 650 322 612 322 566 Z" fill="#050a06" stroke="#07100a" stroke-width="9"></path><g clip-path="url(#mR0-cuenca)"><ellipse cx="398" cy="600" rx="86" ry="62" fill="url(#mR0-fondoOjo)"></ellipse><g class="eye" data-side="-1" transform="translate(398.0 598)"><circle r="62.5" fill="url(#mR0-halo)"></circle><circle r="25" fill="url(#mR0-brasa)"></circle><circle cx="-7.5" cy="-8.5" r="6" fill="#ffffff"></circle></g><rect x="300" y="408.24" width="190" height="130" fill="#93b53c" stroke="#07100a" stroke-width="8"></rect><ellipse cx="396" cy="760" rx="130" ry="98" fill="#cbe76a" stroke="#07100a" stroke-width="8"></ellipse></g></g><g transform="translate(0 0) rotate(4 396 536)"><path d="M 296 560 C 300 512 348 486 404 498 C 446 506 474 530 486 566 C 488 584 480 592 468 584 C 438 556 394 546 350 552 C 326 556 304 576 296 560 Z" fill="#cbe76a" stroke="#07100a" stroke-width="9" stroke-linejoin="round"></path><path d="M 318 536 C 344 508 398 504 438 526 C 400 518 352 520 318 536 Z" fill="#e6f7a0"></path></g><g transform="translate(1000 0) scale(-1 1)"><g transform="translate(0 0) rotate(4 396 536)"><path d="M 296 560 C 300 512 348 486 404 498 C 446 506 474 530 486 566 C 488 584 480 592 468 584 C 438 556 394 546 350 552 C 326 556 304 576 296 560 Z" fill="#cbe76a" stroke="#07100a" stroke-width="9" stroke-linejoin="round"></path><path d="M 318 536 C 344 508 398 504 438 526 C 400 518 352 520 318 536 Z" fill="#e6f7a0"></path></g></g><g transform="rotate(0 500 440)"><path d="M 300 438 C 420 462 580 462 700 438 C 706 470 700 492 690 504 C 560 470 440 470 310 504 C 300 492 294 470 300 438 Z" fill="#07100a" opacity="0.55"></path><path d="M 290 392 L 284 312 L 304 276 L 294 236 C 322 168 376 104 438 66 L 560 24 L 652 42 L 730 16 C 764 66 812 118 846 152 L 860 214 L 880 312 L 816 240 L 778 178 L 768 244 L 738 176 C 728 226 706 270 724 392 Z" fill="url(#mR0-tela)" stroke="#07100a" stroke-width="16" stroke-linejoin="round"></path><path d="M 738 176 L 700 118 L 716 196 C 700 250 690 316 702 392 L 724 392 C 706 270 728 226 738 176 Z" fill="#0d3220"></path><path d="M 730 16 C 764 66 812 118 846 152 L 860 214 L 880 312 L 838 214 C 806 164 758 110 706 74 Z" fill="#3d9a52"></path><path d="M 314 236 C 342 168 392 116 452 84 L 548 52 C 470 106 408 164 372 226 L 344 262 Z" fill="#46a35a"></path><path d="M 404 246 C 470 174 560 134 672 134 L 604 156 L 690 176 C 600 180 516 204 448 254 L 470 214 Z" fill="#0d3220"></path><path d="M 560 40 L 640 56 L 700 100 L 622 84 Z" fill="#0d3220"></path><path d="M 330 286 C 430 240 560 226 684 240 L 610 254 L 676 270 C 560 262 440 274 340 306 Z" fill="#0d3220"></path><g transform="translate(0 -26)"><path d="M 287 338 C 424 300 578 300 712 334 L 716 386 C 580 352 424 352 290 390 Z" fill="#0b2417" stroke="#07100a" stroke-width="10" stroke-linejoin="round"></path><path d="M 298 349 C 424 315 578 315 704 344" fill="none" stroke="#dfe8dd" stroke-width="6" stroke-dasharray="22 13" stroke-linecap="round"></path><g transform="rotate(-3 500 334)"><rect x="440" y="286" width="120" height="92" rx="16" fill="#0b2417" stroke="#07100a" stroke-width="30"></rect><rect x="440" y="286" width="120" height="92" rx="16" fill="#0b2417" stroke="#e9efe6" stroke-width="13"></rect><path d="M 481 306 L 481 358 Q 482 364 488 361 L 530 337 Q 535 333 530 329 L 488 303 Q 482 300 481 306 Z" fill="#8bf02c"></path></g></g><path d="M 66 520 C 150 420 300 366 500 364 C 704 366 856 424 936 516 C 944 530 932 538 918 530 C 800 474 656 448 500 448 C 340 448 200 476 84 534 C 68 540 58 532 66 520 Z" fill="url(#mR0-ala)" stroke="#07100a" stroke-width="16" stroke-linejoin="round"></path><path d="M 120 484 C 220 414 350 386 500 384 C 640 386 760 408 850 456 C 740 424 630 408 500 408 C 356 408 230 432 120 484 Z" fill="#46a35a"></path><path d="M 560 428 C 700 434 820 464 906 510 C 796 470 680 446 560 440 Z" fill="#0d3220"></path><path d="M 440 428 C 310 434 196 462 106 512 C 210 472 320 446 440 440 Z" fill="#0d3220"></path></g></g></svg>
+          <blockquote>«Soy Wizard Skull. Yo pongo los chistes; el trabajo lo hace el reproductor.»</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="partner">
+      <h2>Más de 200 usuarios ya lo usan en producción</h2>
+      <div>
+        <p>Wizard Player es el reproductor de Vortex, nuestro partner: apps de streaming para TV y celular con la marca de cada organización, más la consola y la infraestructura para manejarlas.</p>
+        <a class="button ink" href="https://www.vortexvip.org/es">Conocer Vortex</a>
+      </div>
+    </section>
+
+    <section class="paper" id="lab">
+      <h2>Cambia un ajuste y mira la pantalla</h2>
+      <p class="lead">Son capturas reales de la app de ejemplo en Android TV. Al lado está el código que hace cada cambio.</p>
+      <div class="bench">
+        <div>
+          <div class="tv"><img id="lab-screen" src="../img/size-autofit.webp" width="1120" height="630" alt="La película llena la pantalla de la TV sin deformarse."></div>
+          <div class="stand"></div>
+        </div>
+        <div class="controls">
+        <fieldset>
+          <legend>Tamaño de la imagen</legend>
+          <div class="options">
+            <label><input type="radio" name="lab" checked data-img="../img/size-autofit.webp" data-skull="../img/skull-happy.svg" data-line="«Se acomoda solo. Como yo en mi tumba.»" data-alt="La película llena la pantalla de la TV sin deformarse." data-code="PlayerConfig(&#10;    videoItems = videos,&#10;    «preferenceVideoSize = VideoSizePreference.AUTOFIT»&#10;)"><span>Ajustar</span></label>
+            <label><input type="radio" name="lab" data-img="../img/size-cinematic.webp" data-skull="../img/skull-surprised.svg" data-line="«Qué elegancia. Lloraría, pero me faltan los lagrimales.»" data-alt="La película en formato de cine, con bordes negros." data-code="PlayerConfig(&#10;    videoItems = videos,&#10;    «preferenceVideoSize = VideoSizePreference.CINEMATIC»&#10;)"><span>Cine 2:1</span></label>
+            <label><input type="radio" name="lab" data-img="../img/size-4-3.webp" data-skull="../img/skull-wink.svg" data-line="«El formato de cuando yo tenía piel.»" data-alt="La película en formato 4:3, el de los televisores antiguos." data-code="PlayerConfig(&#10;    videoItems = videos,&#10;    «preferenceVideoSize = VideoSizePreference.RATIO_4_3»&#10;)"><span>4:3</span></label>
+            <label><input type="radio" name="lab" data-img="../img/size-21-9.webp" data-skull="../img/skull-ironic.svg" data-line="«Ancho, muy ancho. Como el ala de mi sombrero.»" data-alt="La película en formato ultra ancho, 21:9." data-code="PlayerConfig(&#10;    videoItems = videos,&#10;    «preferenceVideoSize = VideoSizePreference.RATIO_ULTRAWIDE»&#10;)"><span>21:9</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Subtítulos</legend>
+          <div class="options">
+            <label><input type="radio" name="lab" data-img="../img/subs-white.webp" data-skull="../img/skull-neutral.svg" data-line="«El clásico. Mil años y ni una queja.»" data-alt="Los ajustes de subtítulos con el texto de muestra en blanco." data-code="PlayerConfig(&#10;    videoItems = videos,&#10;    «textColor = 0xFFFFFF»&#10;)"><span>Blancos</span></label>
+            <label><input type="radio" name="lab" data-img="../img/subs-yellow.webp" data-skull="../img/skull-happy.svg" data-line="«Se leen hasta en el inframundo.»" data-alt="Los ajustes de subtítulos con el texto de muestra en amarillo." data-code="PlayerConfig(&#10;    videoItems = videos,&#10;    «textColor = 0xFFEB3B»&#10;)"><span>Amarillos</span></label>
+            <label><input type="radio" name="lab" data-img="../img/subs-xsmall.webp" data-skull="../img/skull-ironic.svg" data-line="«Para quien todavía conserva los ojos.»" data-alt="Los ajustes de subtítulos con el texto de muestra muy pequeño." data-code="PlayerConfig(&#10;    videoItems = videos,&#10;    «fontSize = FontSize.XSMALL»&#10;)"><span>Muy pequeños</span></label>
+            <label><input type="radio" name="lab" data-img="../img/subs-outline.webp" data-skull="../img/skull-evil.svg" data-line="«Para escenas claras y conciencias oscuras.»" data-alt="Los ajustes de subtítulos con el texto de muestra de contorno grueso." data-code="PlayerConfig(&#10;    videoItems = videos,&#10;    «borderType = BorderType.NORMAL»&#10;)"><span>Contorno grueso</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Textos de los botones</legend>
+          <div class="options">
+            <label><input type="radio" name="lab" data-img="../img/text-es.webp" data-skull="../img/skull-happy.svg" data-line="«Este lo entiendo sin conjuros.»" data-alt="El reproductor con los botones en español." data-code="PlayerLabels(&#10;    «audioSubtitlesLabel = &quot;Audio y subtítulos&quot;»,&#10;    «pictureLabel = &quot;Imagen&quot;»,&#10;    «nextEpisodeLabel = &quot;Siguiente episodio&quot;»&#10;)"><span>Español</span></label>
+            <label><input type="radio" name="lab" data-img="../img/text-en.webp" data-skull="../img/skull-neutral.svg" data-line="«Cualquier idioma sirve. Con el élfico seguimos negociando.»" data-alt="El reproductor con los botones en inglés." data-code="PlayerLabels(&#10;    «audioSubtitlesLabel = &quot;Audio &amp; subtitles&quot;»,&#10;    «pictureLabel = &quot;Picture&quot;»,&#10;    «nextEpisodeLabel = &quot;Next episode&quot;»&#10;)"><span>Inglés</span></label>
+            <label><input type="radio" name="lab" data-img="../img/text-pt.webp" data-skull="../img/skull-wink.svg" data-line="«Obrigado. También sé decir adiós, pero todavía no.»" data-alt="El reproductor con los botones en portugués." data-code="PlayerLabels(&#10;    «audioSubtitlesLabel = &quot;Áudio e legendas&quot;»,&#10;    «pictureLabel = &quot;Imagem&quot;»,&#10;    «nextEpisodeLabel = &quot;Próximo episódio&quot;»&#10;)"><span>Portugués</span></label>
+          </div>
+        </fieldset>
+        </div>
+        <pre tabindex="0"><code id="lab-code">PlayerConfig(
+    videoItems = videos,
+    <b>preferenceVideoSize = VideoSizePreference.AUTOFIT</b>
+)</code></pre>
+        <div class="says" aria-live="polite">
+          <img id="lab-skull" src="../img/skull-happy.svg" width="1000" height="1080" alt="">
+          <p id="lab-line">«Se acomoda solo. Como yo en mi tumba.»</p>
+        </div>
+      </div>
+      <p class="lead">Hay más de 35 ajustes, cada uno explicado en la documentación. <a href="https://github.com/fabian7593/Wizard-Player/blob/main/README.es.md#todos-los-ajustes-playerconfig">Ver todos los ajustes</a></p>
+    </section>
+
+    <section id="install">
+      <h2>Instalarlo</h2>
+      <p class="lead">Tu módulo necesita Jetpack Compose, minSdk 24 o más y compileSdk 35 o más.</p>
+      <ol class="steps">
+      <li>
+        <div>
+          <h3>Agrega JitPack</h3>
+          <p>En settings.gradle.kts, junto a los otros repositorios.</p>
+        </div>
+        <div class="block">
+          <button class="copy" type="button" data-copy="step-0" data-done="Copiado">Copiar</button>
+          <pre tabindex="0"><code id="step-0">dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://jitpack.io") }
+    }
+}</code></pre>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Agrega la librería</h3>
+          <p>En el build.gradle.kts del módulo donde la vas a usar.</p>
+        </div>
+        <div class="block">
+          <button class="copy" type="button" data-copy="step-1" data-done="Copiado">Copiar</button>
+          <pre tabindex="0"><code id="step-1">dependencies {
+    implementation("com.github.fabian7593:Wizard-Player:1.0.0")
+}</code></pre>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Muestra el reproductor</h3>
+          <p>Con una lista de videos y qué hacer al salir ya funciona. Lo demás es opcional.</p>
+        </div>
+        <div class="block">
+          <button class="copy" type="button" data-copy="step-2" data-done="Copiado">Copiar</button>
+          <pre tabindex="0"><code id="step-2">WizardVideoPlayer(
+    config = PlayerConfig(
+        videoItems = listOf(
+            VideoItem(
+                title = "Big Buck Bunny",
+                url = "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+            )
+        ),
+        isTv = DeviceTypeUtils.isTv(this)
+    ),
+    onExit = { finish() }
+)</code></pre>
+        </div>
+      </li>
+      </ol>
+      <div class="notes">
+        <div>
+          <h3>¿Tu app es Flutter, React Native o Ionic?</h3>
+          <p>También sirve en la parte de Android: se abre desde un pequeño puente nativo que escribes tú. En iPhone no funciona.</p>
+        </div>
+        <div>
+          <h3>¿Prefieres probarlo sin escribir código?</h3>
+          <p>El repositorio trae una app de ejemplo para TV, teléfono y tablet, con todos los ajustes en pantalla. <a href="https://github.com/fabian7593/Wizard-Player/blob/main/README.es.md#la-app-de-ejemplo">Abrir la app de ejemplo</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="paper">
+      <h2>Lo que pasa cuando algo sale mal</h2>
+      <p class="lead">Un video de prueba con buen internet lo reproduce cualquiera. Estos son los días difíciles.</p>
+      <ul class="cases">
+      <li><strong>Se corta el internet a mitad de la película</strong> <span>Vuelve a abrir el video donde iba. Si la dirección ya no sirve, te pide otra.</span> <code>onStreamUrlFailed</code></li>
+      <li><strong>Pausan el video y se van a cenar</strong> <span>El servidor suele colgar. Al volver, abre de nuevo en el mismo punto.</span> <code>reopenAfterPauseMs</code></li>
+      <li><strong>Dejan el episodio por la mitad</strong> <span>La próxima vez abre en ese segundo y ofrece empezar de nuevo.</span> <code>lastSecondView</code></li>
+      <li><strong>La TV es vieja y el video va a tirones</strong> <span>Baja el trabajo del equipo a cambio de un poco de detalle.</span> <code>decodePerformance</code></li>
+      <li><strong>La TV se queda muda con ciertos audios</strong> <span>Pasa el sonido AC3 y EAC3 por el procesador en vez de la TV.</span> <code>forceSoftwareAudio</code></li>
+      <li><strong>El episodio trae español latino y de España</strong> <span>Los distingue, y recuerda la elección para el siguiente.</span> <code>preferenceLanguage</code></li>
+      <li><strong>Llega un mensaje y no quieren perderse nada</strong> <span>El video sigue en una ventana flotante, en teléfono y tablet.</span> <code>showPictureInPictureButton</code></li>
+      <li><strong>Quieren verlo en la TV de la sala</strong> <span>Pone el botón y la pantalla de transmisión. El envío lo hace tu app, con Google Cast, DLNA o el SDK que prefieras.</span> <code>showCastButton</code></li>
+      </ul>
+    </section>
+
+    <section id="video">
+      <h2>Todo explicado en 9 minutos</h2>
+      <p class="lead">Wizard Skull recorre los ajustes y las funciones, capítulo por capítulo. El video está en español, con subtítulos.</p>
+      <div class="watch">
+        <a class="player" id="player" href="https://youtu.be/wUU6l5rL3GI" data-video="wUU6l5rL3GI" data-title="Video de Wizard Player">
+          <img src="../img/video.webp" width="1280" height="720" alt="Miniatura del video: Wizard Skull junto a una TV con el reproductor." loading="lazy">
+          <span class="button main play"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1.5v15a1 1 0 0 0 1.5.9l12.6-7.5a1 1 0 0 0 0-1.8L2.5.6A1 1 0 0 0 1 1.5Z" fill="currentColor"/></svg>Ver el video</span>
+        </a>
+        <ol class="chapters" aria-label="Capítulos">
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=0" data-at="0"><time datetime="PT0S">0:00</time><span>Wizard Player en un minuto</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=55" data-at="55"><time datetime="PT55S">0:55</time><span>Qué es, y para quién</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=104" data-at="104"><time datetime="PT104S">1:44</time><span>Instalarlo</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=151" data-at="151"><time datetime="PT151S">2:31</time><span>Usarlo</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=197" data-at="197"><time datetime="PT197S">3:17</time><span>Con el control y con los dedos</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=250" data-at="250"><time datetime="PT250S">4:10</time><span>Idiomas, subtítulos e imagen</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=316" data-at="316"><time datetime="PT316S">5:16</time><span>Tu marca</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=348" data-at="348"><time datetime="PT348S">5:48</time><span>Cuando la red te odia</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=392" data-at="392"><time datetime="PT392S">6:32</time><span>Equipos débiles y sonido</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=438" data-at="438"><time datetime="PT438S">7:18</time><span>Eventos y cast</span></a></li>
+        <li><a href="https://youtu.be/wUU6l5rL3GI?t=508" data-at="508"><time datetime="PT508S">8:28</time><span>Pruébalo sin escribir código</span></a></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="bye">
+      <img src="../img/skull-wink.svg" width="1000" height="1080" alt="" loading="lazy">
+      <p>«Que tus cuadros sean fluidos y tus subtítulos lleguen a tiempo. Wizard Skull se retira, hasta la próxima invocación.»</p>
+    </div>
+    <div class="links">
+      <a href="https://github.com/fabian7593/Wizard-Player">Código en GitHub</a>
+      <a href="https://github.com/fabian7593/Wizard-Player/blob/main/README.es.md">Documentación</a>
+      <a href="https://jitpack.io/#fabian7593/Wizard-Player">Versiones en JitPack</a>
+      <a href="https://github.com/fabian7593/Wizard-Player/issues">Reportar un error</a>
+      <a href="https://www.vortexvip.org/es">Vortex</a>
+    </div>
+    <div class="credits">
+      <p>Creado por <a href="https://github.com/fabian7593">Arcane Coder</a> (Fabián Rosales). Licencia Apache 2.0.</p>
+      <p>Usa <a href="https://www.videolan.org/vlc/libvlc.html">LibVLC</a>, de VideoLAN, con licencia LGPL 2.1 o posterior: si publicas una app con ella, cumple también esa licencia.</p>
+      <p>En las capturas se ve <a href="https://orange.blender.org">Elephants Dream</a>, © 2006 Blender Foundation / Netherlands Media Art Institute, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>.</p>
+    </div>
+  </footer>
+  <script src="../app.js" defer></script>
+</body>
+</html>

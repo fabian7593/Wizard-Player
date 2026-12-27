@@ -10,6 +10,11 @@
 Esta es la documentación oficial de **Wizard Player**, una librería profesional y funcional para reproducir video en Android TV, teléfonos y tablets.
 Aunque está escrita con un tono sarcástico y humorístico para hacerla más entretenida, todo el contenido es completamente válido, útil y listo para producción.
 
+🌐 **Míralo antes de instalarlo:** [**fabian7593.github.io/Wizard-Player**](https://fabian7593.github.io/Wizard-Player/es/)
+Cambia un ajuste, mira la captura real y llévate la línea de código. También hay un [video de 9 minutos](https://youtu.be/wUU6l5rL3GI) donde Wizard Skull explica todo lo que trae.
+
+🤝 **Ya ronda en producción:** Wizard Player es el reproductor de nuestro partner [**Vortex**](https://www.vortexvip.org/es), con más de 200 usuarios viéndolo en producción.
+
 **En la TV, solo con el control remoto.** La app de ejemplo y el reproductor, con el foco siempre a la vista: subtítulos amarillos, otro idioma, otro tamaño de imagen y de vuelta al principio.
 
 ![La app de ejemplo y el reproductor en Android TV, manejados con el control remoto](https://github.com/fabian7593/Wizard-Player/blob/main/imgs/tv-es.gif?raw=true)
