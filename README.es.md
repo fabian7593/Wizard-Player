@@ -15,6 +15,8 @@ Cambia un ajuste, mira la captura real y llévate la línea de código. También
 
 🤝 **Ya ronda en producción:** Wizard Player es el reproductor de nuestro partner [**Vortex**](https://www.vortexvip.org/es), con más de 200 usuarios viéndolo en producción.
 
+🧙 **Quién invocó todo esto:** Arcane Coder (Fabián Rosales). [CV](https://fabian7593.github.io/) · [LinkedIn](https://www.linkedin.com/in/frosales-softdev/) · [GitHub](https://github.com/fabian7593)
+
 **En la TV, solo con el control remoto.** La app de ejemplo y el reproductor, con el foco siempre a la vista: subtítulos amarillos, otro idioma, otro tamaño de imagen y de vuelta al principio.
 
 ![La app de ejemplo y el reproductor en Android TV, manejados con el control remoto](https://github.com/fabian7593/Wizard-Player/blob/main/imgs/tv-es.gif?raw=true)
@@ -432,7 +434,7 @@ Android 7.0 (API 24) en adelante:
 
 ¿Encontraste un bug? [Abre un issue](https://github.com/fabian7593/Wizard-Player/issues) con el equipo, la versión de Android y lo que hiciste antes de la maldición.
 
-O contacta directamente con [Arcane Coder](https://github.com/fabian7593)... si es que logra volver del limbo de bugs.
+O contacta directamente con Arcane Coder en [LinkedIn](https://www.linkedin.com/in/frosales-softdev/) o [GitHub](https://github.com/fabian7593)... si es que logra volver del limbo de bugs.
 En todo caso, también puedes usar la ouija, nos vemos hoy a medianoche.
 
 **Para publicar una versión** (solo los guardianes del repositorio): cambia `libraryVersion` en `WizardPlayerLibrary/build.gradle.kts`, haz commit y sube un tag con ese mismo número. JitPack la compila la primera vez que alguien la pide. Para probarla antes en tu computadora:

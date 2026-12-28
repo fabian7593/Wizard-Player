@@ -15,6 +15,8 @@ Change a setting, watch a real capture and take the line of code. There is also 
 
 🤝 **Already haunting production:** Wizard Player is the player inside our partner [**Vortex**](https://www.vortexvip.org/en), with more than 200 users watching in production.
 
+🧙 **Who summoned all this:** Arcane Coder (Fabián Rosales). [Resume](https://fabian7593.github.io/) · [LinkedIn](https://www.linkedin.com/in/frosales-softdev/) · [GitHub](https://github.com/fabian7593)
+
 **On the TV, with nothing but the remote.** The sample app and the player, with the focus always in sight: yellow subtitles, another language, another picture size, and back to the beginning.
 
 ![The sample app and the player on Android TV, driven with the remote](https://github.com/fabian7593/Wizard-Player/blob/main/imgs/tv-en.gif?raw=true)
@@ -432,7 +434,7 @@ Android 7.0 (API 24) and later:
 
 Found a bug? [Open an issue](https://github.com/fabian7593/Wizard-Player/issues) with the device, the Android version and what you did before the curse.
 
-Or contact [Arcane Coder](https://github.com/fabian7593)... if he ever returns from the limbo of bugs.
+Or contact Arcane Coder on [LinkedIn](https://www.linkedin.com/in/frosales-softdev/) or [GitHub](https://github.com/fabian7593)... if he ever returns from the limbo of bugs.
 Or use a Ouija board. See you at midnight.
 
 **To publish a version** (guardians of the repository only): change `libraryVersion` in `WizardPlayerLibrary/build.gradle.kts`, commit, and push a tag with that same number. JitPack builds it the first time somebody asks for it. To test it before on your computer:
