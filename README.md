@@ -11,7 +11,7 @@ This is the official documentation for **Wizard Player**, a professional and ful
 While written in a sarcastic and humorous tone for a more entertaining read, all content is completely valid, useful, and production-ready.
 
 🌐 **See it before you install it:** [**fabian7593.github.io/Wizard-Player**](https://fabian7593.github.io/Wizard-Player/)
-Change a setting, watch a real capture and take the line of code. There is also a [9-minute video](https://youtu.be/wUU6l5rL3GI) where Wizard Skull explains every feature (in Spanish).
+Change a setting, watch a real capture and take the line of code. There is also a [9-minute video](https://youtu.be/PEVWQtA4hkM) where Wizard Skull explains every feature ([also in Spanish](https://youtu.be/wUU6l5rL3GI)).
 
 🤝 **Already haunting production:** Wizard Player is the player inside our partner [**Vortex**](https://www.vortexvip.org/en), with more than 200 users watching in production.
 

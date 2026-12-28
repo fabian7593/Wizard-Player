@@ -11,7 +11,7 @@ Esta es la documentación oficial de **Wizard Player**, una librería profesiona
 Aunque está escrita con un tono sarcástico y humorístico para hacerla más entretenida, todo el contenido es completamente válido, útil y listo para producción.
 
 🌐 **Míralo antes de instalarlo:** [**fabian7593.github.io/Wizard-Player**](https://fabian7593.github.io/Wizard-Player/es/)
-Cambia un ajuste, mira la captura real y llévate la línea de código. También hay un [video de 9 minutos](https://youtu.be/wUU6l5rL3GI) donde Wizard Skull explica todo lo que trae.
+Cambia un ajuste, mira la captura real y llévate la línea de código. También hay un [video de 9 minutos](https://youtu.be/wUU6l5rL3GI) donde Wizard Skull explica todo lo que trae ([también en inglés](https://youtu.be/PEVWQtA4hkM)).
 
 🤝 **Ya ronda en producción:** Wizard Player es el reproductor de nuestro partner [**Vortex**](https://www.vortexvip.org/es), con más de 200 usuarios viéndolo en producción.
 
